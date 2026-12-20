@@ -1,14 +1,14 @@
 ---
-date: '2017-11-01'
-title: 'Apple Music Facebook Messenger Integration'
+date: '2025-01-10'
+title: 'Power Management System on FPSO Brazil'
 github: ''
-external: 'https://www.theverge.com/2017/10/5/16433770/facebook-messenger-apple-music-bot-song-streaming'
+external: 'https://www.linkedin.com/in/jeffry-julianto-682bb6170'
 tech:
-  - Ember
-  - JS
-  - SCSS
-company: 'Apple'
+  - PMS
+  - FPSO
+  - Brazil
+company: 'FPSO Brazil'
 showInProjects: true
 ---
 
-Facebook Messenger chat bot extension featuring authentication and full song streaming from within the Messenger app. Read more about it on [The Verge](https://www.theverge.com/2017/10/5/16433770/facebook-messenger-apple-music-bot-song-streaming).
+Installation and Commissioning PMS on FPSO Brazil

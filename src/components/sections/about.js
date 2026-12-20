@@ -126,7 +126,7 @@ const About = () => {
     sr.reveal(revealContainer.current, srConfig());
   }, []);
 
-  const skills = ['Turbine-Generator 135MW', 'Turbine-Generator 400MW', '150kV Bus Protection', 'Transformer 300MVA', 'Starter and Drive', 'UPS-Battery Charger'];
+  const skills = ['PMS FPSO Brazil', 'PMS Offshore Azerbaijan', 'PMS Shell Nigeria', 'PMS Saipem Nigeria', 'Generator TG10 Kerinci', 'Generator TG9 Kerinci'];
 
   return (
     <StyledAboutSection id="about" ref={revealContainer}>
@@ -143,15 +143,15 @@ const About = () => {
 
             <p>
               Fast-forward to today, and I’ve had the privilege of working at{' '}
+              <a href="https://www.bakerhughes.com/">Baker Hughes</a>,{' '}
               <a href="https://www.aprilasia.com/">APRIL Group</a>,{' '}
-              <a href="https://www.chevron.com/">Chevron Pacific Indonesia</a>,{' '}
-              <a href="https://www.pertamina.com/">Pertamina RU II</a>, and{' '}
-              <a href="https://www.unri.ac.id/">T3 LAB</a>.
+              <a href="https://www.chevron.com/">Chevron Pacific Indonesia</a>, and{' '}
+              <a href="https://www.pertamina.com/">Pertamina RU II</a>.
             </p>
 
             <p>
-              Now my main focus these days are commissioning Turbine-Generator 400MW,
-              AVR, Protection Relay, SCADA, and GIS.
+              Now my main focus these days are commissioning of Power Management System,
+              AVR, Protection Relay, and GIS.
             </p>
             <p>
             Here are a few projects I’ve been working with recently:</p>

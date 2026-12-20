@@ -59,18 +59,16 @@ const Hero = () => {
   }, []);
 
   const one = <h1>Hi, my name is</h1>;
-  const two = <h2 className="big-heading">Jeffry Julianto.</h2>;
-  const three = <h3 className="big-heading">I'm a Electrical Engineer</h3>;
+  const two = <h2 className="big-heading">Jeffry Julianto</h2>;
+  const three = <h3 className="big-heading">I'm an Electrical Engineer</h3>;
   const four = (
     <>
       <p>
-        Specializing in Power System (Generation - Transmission - Distribution - Load).
-        Currently, I’m focused on ensuring the availability and reliability of electrical
-        power distribution to mill wide area through power transmission line at voltage level
-        150kV, 33kV, 20kV and distribution to various load 6600V, 690V, and 400V
-        at{' '}
-        <a href="https://www.aprilasia.com/" target="_blank" rel="noreferrer">
-          RAPP (APRIL Group - RGE)
+        I'm a Lead Electrical Engineer specialising in Power Generation and Power Management System (PMS)
+        with experience in Generator, Excitation, AVR, PMS, and Protection on various plant such as Oil & Gas, Offshore Platform, and Power Plant.
+        Passionate about delivering reliable, efficient, and integrated power solutions for complex industrial and energy application at{' '}
+        <a href="https://www.bakerhughes.com/" target="_blank" rel="noreferrer">
+          Baker Hughes - BRUSH Power Generation
         </a>
         .
       </p>
